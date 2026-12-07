@@ -9,6 +9,7 @@ I enjoy exploring AI tools, software testing, automation, and practical solution
 
 <p align="center"><a href="https://github.com/im-Wen/Snap2Calendar/releases/download/v0.5/snap2calendar-v0.5-beta.zip"><img src="assets/download.png" width="32%" alt="Step 1: Download the Snap2Calendar skill ZIP file"></a><img src="assets/upload-start.png" width="65%" alt="Step 2: Upload the ZIP to a new ChatGPT chat. Step 3: Take or upload a picture of your schedule to begin."></p>
 
+**Mobile users:** If the ZIP file displays unreadable characters in an in-app browser (such as LinkedIn), please open the download link in Safari or Chrome.
 
 #### *After uploading the ZIP, enter `Load and follow the Snap2Calendar skill.` in a chat that supports file uploads and code execution.
 
