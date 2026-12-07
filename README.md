@@ -11,7 +11,7 @@ I enjoy exploring AI tools, software testing, automation, and practical solution
 
 **Mobile users:** If the ZIP file displays unreadable characters in an in-app browser (such as LinkedIn), please open the download link in Safari or Chrome.
 
-#### *After uploading the ZIP, enter `Load and follow the Snap2Calendar skill.` in a chat that supports file uploads and code execution.
+#### *After uploading the ZIP, enter `follow skill` in a chat that supports file uploads and code execution.
 
 [View Snap2Calendar on GitHub](https://github.com/im-Wen/Snap2Calendar) · **Beta**
 
