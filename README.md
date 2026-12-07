@@ -12,7 +12,7 @@ I enjoy exploring AI tools, software testing, automation, and practical solution
 
 #### *After uploading the ZIP, enter `Load and follow the Snap2Calendar skill.` in a chat that supports file uploads and code execution.
 
-[View Snap2Calendar on GitHub](https://github.com/im-Wen/Snap2Calendar) · **V0.4 Beta**
+[View Snap2Calendar on GitHub](https://github.com/im-Wen/Snap2Calendar) · **Beta**
 
 
 
